@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>سایت Madyar</title>
+
+  <style>
+    body{
+      background:#222;
+      color:white;
+      font-family:sans-serif;
+      text-align:center;
+      padding-top:60px;
+    }
+
+    .card{
+      background:#333;
+      width:300px;
+      margin:auto;
+      padding:20px;
+      border-radius:20px;
+    }
+
+    img{
+      width:120px;
+      border-radius:50%;
+    }
+
+    button{
+      padding:10px 20px;
+      border:none;
+      border-radius:10px;
+      cursor:pointer;
+      font-size:16px;
+    }
+
+    button:hover{
+      background:orange;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+
+    <img src="https://i.imgur.com/6VBx3io.png">
+
+    <h1>Madyar</h1>
+
+    <p>
+      علاقه‌مند به تکنولوژی، والیبال و مهاجرت 😄
+    </p>
+
+    <button onclick="showMessage()">
+      کلیک کن
+    </button>
+
+  </div>
+
+  <script>
+    function showMessage(){
+      alert("خوش اومدی به سایت من 😎");
+    }
+  </script>
+
+</body>
+</html>
